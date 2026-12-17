@@ -1,0 +1,6 @@
+{
+  "name": "Nikah Motion Studio — GSAP Wedding Invitation Replica",
+  "description": "Frame-accurate GSAP wedding invitation animation studio with laser-cut lace envelope opening, Islamic calligraphy reveals, and dynamic couple/event variables.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
